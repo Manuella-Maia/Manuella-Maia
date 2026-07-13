@@ -85,12 +85,3 @@ Aqui você encontra minha evolução na programação através de exercícios pr
 
 ⭐ Se você curtiu algum projeto, deixa uma estrela no repositório  
 🤝 Aberta a feedbacks, colaborações e oportunidades de aprendizado
-
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="1" alt="Linha divisória animada" />
-
-<br>
-
-<p align="center">
-  ⭐ Se algum projeto foi útil, considere deixar uma estrela no repositório.<br>
-  🤝 Aberta a feedbacks, colaborações e oportunidades de aprendizado.
-</p>
