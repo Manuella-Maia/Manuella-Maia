@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=115&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D6FF3F,100:238636&height=115&section=header"/>
 
 <div align="center">
 
@@ -18,25 +18,42 @@ Técnica em Desenvolvimento de Sistemas (Senai CTTI/MG) e aprendiz de programaç
 
 ## Stack
 
+#### Desenvolvimento
+
 <div align="center">
-  <img src="https://img.shields.io/badge/javascript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/html5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/css3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6" />
-  <img src="https://img.shields.io/badge/node.js-161B22?style=for-the-badge&logo=node.js&logoColor=339933" />
+
+<img src="https://img.shields.io/badge/javascript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />  <img src="https://img.shields.io/badge/html5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26" /> <img src="https://img.shields.io/badge/css3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6" />
+
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/express.js-161B22?style=for-the-badge&logo=express&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/rest_apis-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" />
-  <img src="https://img.shields.io/badge/mysql-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-  <img src="https://img.shields.io/badge/sqlite-161B22?style=for-the-badge&logo=sqlite&logoColor=003B57" />
+
+<img src="https://img.shields.io/badge/node.js-161B22?style=for-the-badge&logo=node.js&logoColor=339933" /> <img src="https://img.shields.io/badge/express.js-161B22?style=for-the-badge&logo=express&logoColor=FFFFFF" /> <img src="https://img.shields.io/badge/rest_apis-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" />
+
 </div>
 
+#### Banco de dados
+
 <div align="center">
-  <img src="https://img.shields.io/badge/jest-161B22?style=for-the-badge&logo=jest&logoColor=C21325" />
-  <img src="https://img.shields.io/badge/git-161B22?style=for-the-badge&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/github-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/vercel-161B22?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
+
+<img src="https://img.shields.io/badge/mysql-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1" /> <img src="https://img.shields.io/badge/sqlite-161B22?style=for-the-badge&logo=sqlite&logoColor=003B57" />
+
+</div>
+
+#### Testes e ferramentas
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/jest-161B22?style=for-the-badge&logo=jest&logoColor=C21325" /> <img src="https://img.shields.io/badge/git-161B22?style=for-the-badge&logo=git&logoColor=F05032" /> <img src="https://img.shields.io/badge/github-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF" /> <img src="https://img.shields.io/badge/vercel-161B22?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
+
+</div>
+
+#### Em aprendizado
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/typescript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6" /> <img src="https://img.shields.io/badge/php-161B22?style=for-the-badge&logo=php&logoColor=777BB4" />
+
 </div>
 
 ---
@@ -122,7 +139,7 @@ de sistemas, incluindo fundamentos de IoT (Cisco Academy).
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2563eb,100:060d1f&section=footer&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:238636,100:D6FF3F&section=footer&animation=fadeIn" />
 
 </div>
 
