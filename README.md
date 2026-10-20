@@ -71,25 +71,73 @@ Técnica em Desenvolvimento de Sistemas (Senai CTTI/MG) e aprendiz de programaç
 
 ---
 
-
-
 ## Projetos Em Destaque
 
 <div align="center">
-  <p align="center">
-<a href="https://github.com/Manuella-Maia/alura-challenge-DOM-JS">
-  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Manuella-Maia&repo=alura-challenge-DOM-JS&theme=tokyonight&hide_border=true&bg_color=060d1f&title_color=E6EDF3&text_color=C9D1D9&icon_color=60A5FA" alt="Repositório alura-challenge-DOM-JS" /></a>
-<a href="https://github.com/Manuella-Maia/node-express-space-crud">
-  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Manuella-Maia&repo=node-express-space-crud&theme=tokyonight&hide_border=true&bg_color=060d1f&title_color=E6EDF3&text_color=C9D1D9&icon_color=60A5FA" alt="Repositório node-express-space-crud" /></a>
-<a href="https://github.com/Manuella-Maia/bolao-copa-landing-page">
-  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Manuella-Maia&repo=bolao-copa-landing-page&theme=tokyonight&hide_border=true&bg_color=060d1f&title_color=E6EDF3&text_color=C9D1D9&icon_color=60A5FA" alt="Repositório bolao-copa-landing-page" /></a>
-<a href="https://github.com/Manuella-Maia/projeto-sistema-aeroporto">
-  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Manuella-Maia&repo=projeto-sistema-aeroporto&theme=tokyonight&hide_border=true&bg_color=060d1f&title_color=E6EDF3&text_color=C9D1D9&icon_color=60A5FA" alt="Repositório projeto-sistema-aeroporto" /></a>
-<a href="https://github.com/Manuella-Maia/7daysOfCode-estrutura-dados">
-  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Manuella-Maia&repo=7daysOfCode-estrutura-dados&theme=tokyonight&hide_border=true&bg_color=060d1f&title_color=E6EDF3&text_color=C9D1D9&icon_color=60A5FA" alt="Repositório 7daysOfCode-estrutura-dados" /></a>
-<a href="https://github.com/Manuella-Maia/gamer-manifesto-fullstack">
-  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Manuella-Maia&repo=gamer-manifesto-fullstack&theme=tokyonight&hide_border=true&bg_color=060d1f&title_color=E6EDF3&text_color=C9D1D9&icon_color=60A5FA" alt="Repositório gamer-manifesto-fullstack" /></a>
-  </p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📖 <a href="https://github.com/Manuella-Maia/node-express-space-crud">node-express-space-crud</a></h3>
+      <p>API RESTful para gerenciamento de dados desenvolvida com Node.js, Express e integração com banco de dados MySQL.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✈️ <a href="https://github.com/Manuella-Maia/projeto-sistema-aeroporto">projeto-sistema-aeroporto</a></h3>
+      <p>Sistema back-end modelado para gerenciamento, controle de voos e estrutura de dados aeroportuários.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎮 <a href="https://github.com/Manuella-Maia/gamer-manifesto-fullstack">gamer-manifesto-fullstack</a></h3>
+      <p>Aplicação Full Stack com regras de negócio completas, manipulação de rotas e integração com banco de dados.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/Manuella-Maia/alura-challenge-DOM-JS">alura-challenge-DOM-JS</a></h3>
+      <p>Projeto focado em conceitos avançados de manipulação dinâmica do DOM e eventos usando JavaScript puro.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚽ <a href="https://github.com/Manuella-Maia/bolao-copa-landing-page">bolao-copa-landing-page</a></h3>
+      <p>Landing page temática desenvolvida para organização e palpites de jogos de futebol.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Manuella-Maia/7daysOfCode-estrutura-dados">7daysOfCode-estrutura-dados</a></h3>
+      <p>Desafio prático de 7 dias focando em lógica de programação, estruturas de dados e resolução de problemas em JS.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      </p>
+    </td>
+  </tr>
+</table>
+
 </div>
 
 ---
@@ -118,6 +166,7 @@ Técnica em Desenvolvimento de Sistemas (Senai CTTI/MG) e aprendiz de programaç
 </picture>
 
 </div>
+
 
 ---
 
