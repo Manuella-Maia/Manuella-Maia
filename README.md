@@ -145,14 +145,14 @@ Técnica em Desenvolvimento de Sistemas (Senai CTTI/MG) e aprendiz de programaç
 ## GitHub
 
 <div align="center">
-  <a href="https://github.com/Manuella-Maia" target="_blank">
-    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Manuella-Maia&theme=github_dark" alt="Estatísticas gerais do GitHub"/>
-    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Manuella-Maia&theme=github_dark" alt="Repositórios por linguagem"/>
-  </a>
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Manuella-Maia&theme=dark" alt="Sequência de contribuições no GitHub"/>
+<img src="https://streak-stats.demolab.com?user=Manuella-Maia&theme=dark&hide_border=true&background=161B22&stroke=30363D&ring=D6FF3F&fire=238636&currStreakLabel=D6FF3F&sideLabels=E6EDF3&dates=8B949E&sideNums=238636&currStreakNum=D6FF3F" />
+
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Manuella-Maia&show_icons=true&include_all_commits=true&hide_border=true&bg_color=161B22&title_color=D6FF3F&icon_color=238636&text_color=E6EDF3&card_width=400" height="180" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manuella-Maia&layout=compact&hide_border=true&bg_color=161B22&title_color=D6FF3F&text_color=E6EDF3&langs_count=6&card_width=400" height="180" />
+
 </div>
 
 ---
