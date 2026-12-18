@@ -1,6 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D6FF3F,100:238636&height=115&section=header"/>
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D6FF3F,100:238636&height=115&section=header"/>
 
 <div align="center">
+
+<br>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=E6EDF3&center=true&vCenter=true&width=950&height=90&lines=Ol%C3%A1%2C+eu+sou+Manuella+Maia;Desenvolvedora+Back-End+%7C+T%C3%A9cnica+em+Desenvolvimento+de+Sistemas;JavaScript+%7C+Node.js+%7C+Express+%7C+MySQL;REST+APIs+%7C+SQL+%7C+Testes;Modelagem+de+dados+%7C+Regras+de+neg%C3%B3cio+%7C+Deploy)](https://git.io/typing-svg)
 
@@ -9,6 +11,14 @@
 ---
 
 ## Sobre
+
+<div align="center">
+  <img 
+    width="50%"
+    src="https://raw.githubusercontent.com/Manuella-Maia/Manuella-Maia/main/assets/banner-manuella.jpg"
+    alt="Manuella Maia - Programação, tecnologia e desenvolvimento"
+  />
+</div>
 
 **Lógica sólida. Back-end funcional.**
 
@@ -191,4 +201,3 @@ de sistemas, incluindo fundamentos de IoT (Cisco Academy).
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:238636,100:D6FF3F&section=footer&animation=fadeIn" />
 
 </div>
-
