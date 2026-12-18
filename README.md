@@ -14,7 +14,7 @@
 
 <div align="center">
   <img 
-    width="50%"
+    width="600"
     src="https://raw.githubusercontent.com/Manuella-Maia/Manuella-Maia/main/assets/banner-manuella.jpg"
     alt="Manuella Maia - Programação, tecnologia e desenvolvimento"
   />
