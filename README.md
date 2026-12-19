@@ -12,13 +12,13 @@
 
 ## Sobre
 
-<div align="center">
+<!-- <div align="center">
   <img 
     width="400"
     src="https://raw.githubusercontent.com/Manuella-Maia/Manuella-Maia/main/assets/banner-manuella.jpg"
     alt="Manuella Maia - Programação, tecnologia e desenvolvimento"
   />
-</div>
+</div> -->
 
 **Lógica sólida. Back-end funcional.**
 
